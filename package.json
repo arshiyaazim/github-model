@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "dotenv": "latest",
+    "openai": "latest",
+    "pg": "latest",
+    "redis": "latest"
+  }
+}
